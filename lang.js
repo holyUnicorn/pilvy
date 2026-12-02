@@ -55,10 +55,6 @@
 
   applyTheme(root.getAttribute('data-theme-mode') || 'auto');
   darkQuery.addEventListener('change', function () { applyTheme(root.getAttribute('data-theme-mode')); });
-  window.addEventListener('hashchange', function () {
-    var match = location.hash.match(/theme=(light|dark)/);
-    if (match) applyTheme(match[1]);
-  });
 
   button.addEventListener('click', function (event) {
     event.stopPropagation();
