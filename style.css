@@ -1,10 +1,10 @@
-:root{--ink:#2A2238;--soft:#625873;--cream:#FBF3E8;--orange:#F4A04B;--sky:#CBDDFF}
+:root{--ink:#2A2238;--soft:#625873;--cream:#FBF3E8;--orange:#F4A04B;--sky:#CBDDFF;--peach:#FFE6CC}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
-header{display:flex;align-items:center;gap:12px;margin-bottom:24px}
-header a{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:900;font-size:26px}
-.logo{width:48px;height:48px;border-radius:14px;background:var(--sky);border:2.5px solid var(--ink);display:flex;align-items:center;justify-content:center}
+main{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:900;font-size:26px}
+.brand img{width:48px;height:48px;border-radius:14px;border:2.5px solid var(--ink);display:block}
 h1{font-size:30px;font-weight:900;line-height:1.2;margin:24px 0 8px}
 h2{font-size:21px;font-weight:900;margin:32px 0 8px}
 p,li{font-size:16px}
@@ -12,11 +12,20 @@ a{color:var(--ink)}
 .card{background:#fff;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);border-radius:24px;padding:20px 22px;margin:20px 0}
 .muted{color:var(--soft);font-size:14px}
 nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-nav a{padding:10px 18px;border-radius:999px;border:2.5px solid var(--ink);background:#fff;font-weight:800;text-decoration:none}
-header{justify-content:space-between}
+nav a{padding:10px 18px;border-radius:999px;border:2.5px solid var(--ink);box-shadow:0 3px 0 var(--ink);background:#fff;font-weight:800;text-decoration:none;transition:transform .12s,box-shadow .12s}
+nav a:active{transform:translateY(3px);box-shadow:0 0 0 var(--ink)}
 .lang{position:relative}
-.lang button{font:inherit;font-weight:800;font-size:15px;color:var(--ink);background:#fff;border:2.5px solid var(--ink);box-shadow:0 3px 0 var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}
-.lang ul{position:absolute;right:0;top:calc(100% + 10px);margin:0;padding:6px;list-style:none;background:#fff;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);border-radius:18px;min-width:150px;z-index:2}
-.lang li button{width:100%;text-align:left;border:0;box-shadow:none;border-radius:12px;padding:10px 12px;background:transparent}
-.lang li button:hover,.lang li button[aria-current="true"]{background:var(--sky)}
-[hidden]{display:none!important}
+.lang-button{display:flex;align-items:center;gap:8px;height:48px;padding:0 14px 0 12px;font:inherit;font-weight:800;font-size:15px;color:var(--ink);background:#fff;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);border-radius:16px;cursor:pointer;transition:transform .12s,box-shadow .12s}
+.lang-button:active,.lang-button[aria-expanded="true"]{transform:translateY(4px);box-shadow:0 0 0 var(--ink)}
+.lang-button .globe{width:28px;height:28px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center}
+.lang-button .chevron{transition:transform .18s}
+.lang-button[aria-expanded="true"] .chevron{transform:rotate(180deg)}
+.lang-menu{position:absolute;right:0;top:calc(100% + 14px);margin:0;padding:8px;list-style:none;background:#fff;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);border-radius:20px;min-width:200px;z-index:2;transform-origin:top right;transition:opacity .14s,transform .14s}
+.lang-menu[hidden]{display:block!important;opacity:0;transform:scale(.94) translateY(-6px);pointer-events:none;visibility:hidden}
+.lang-menu button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font:inherit;font-weight:800;font-size:15px;color:var(--ink);text-align:left;background:transparent;border:0;border-radius:12px;padding:11px 12px;cursor:pointer}
+.lang-menu button:hover{background:var(--peach)}
+.lang-menu button[aria-current="true"]{background:var(--sky)}
+.lang-menu .check{opacity:0}
+.lang-menu button[aria-current="true"] .check{opacity:1}
+[data-lang][hidden]{display:none}
+@media (max-width:420px){.lang-button .name{display:none}.lang-button{padding:0 10px}}

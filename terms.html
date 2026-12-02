@@ -3,23 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilvy — Terms of Use</title>
+<title>Pilvy</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-<body>
+<body data-titled="true">
 <main>
 <header>
-<a href="index.html"><span class="logo"><svg aria-hidden="true" width="34" height="27" viewBox="0 0 200 160"><path d="M52 136 C24 136 10 114 18 94 C4 78 16 50 42 52 C44 28 72 14 96 28 C112 8 150 14 156 44 C182 42 198 68 186 90 C198 110 182 136 156 136 Z" fill="#FFFFFF" stroke="#2A2238" stroke-width="9" stroke-linejoin="round"></path><path d="M72 90 Q82 98 92 90 M112 90 Q122 98 132 90" fill="none" stroke="#2A2238" stroke-width="9" stroke-linecap="round"></path></svg></span>Pilvy</a>
+<a class="brand" href="index.html"><img src="favicon.svg?v=3" alt="">Pilvy</a>
 <div class="lang">
-<button id="lang-button" type="button" aria-haspopup="true" aria-expanded="false">English</button>
-<ul id="lang-menu" hidden>
-<li><button type="button" data-set-lang="en">English</button></li>
-<li><button type="button" data-set-lang="ru">Русский</button></li>
+<button class="lang-button" id="lang-button" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language">
+<span class="globe"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.5 12h17M12 3.5c3 3.2 3 13.8 0 17M12 3.5c-3 3.2-3 13.8 0 17"></path></svg></span><span class="name" id="lang-name">English</span><svg class="chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+</button>
+<ul class="lang-menu" id="lang-menu" hidden>
+<li><button type="button" data-set-lang="en"><span>English</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
+<li><button type="button" data-set-lang="de"><span>Deutsch</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
+<li><button type="button" data-set-lang="es"><span>Español</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
+<li><button type="button" data-set-lang="fr"><span>Français</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
+<li><button type="button" data-set-lang="it"><span>Italiano</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
+<li><button type="button" data-set-lang="ru"><span>Русский</span><svg class="check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></button></li>
 </ul>
 </div>
 </header>
-
 <div data-lang="en">
 <h1>Terms of Use</h1>
 <p class="muted">Last updated: December 2, 2026</p>
@@ -50,10 +56,135 @@ the extent permitted by law, is not liable for consequences of using the app.</p
 <h2>Changes and contact</h2>
 <p>These terms may be updated; the new version will be published on this page with a new date. Questions:
 <a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
+</div>
+<div data-lang="de" hidden>
+<h1>Nutzungsbedingungen</h1>
+<p class="muted">Zuletzt aktualisiert: 2. Dezember 2026</p>
+<p>Mit der Nutzung der App Pilvy erklären Sie sich mit diesen Bedingungen einverstanden.</p>
 
+<h2>Wofür die App gedacht ist</h2>
+<p>Pilvy bietet Atemübungen, die Ihnen helfen, sich zu entspannen. Die App ist kein Medizinprodukt und ersetzt keine
+fachliche Beratung, Diagnose oder Behandlung. Wenn Sie eine Erkrankung haben, schwanger sind oder nicht sicher sind, ob
+Atemübungen für Sie geeignet sind, sprechen Sie vorher mit einer Ärztin oder einem Arzt.</p>
+
+<h2>Sicher üben</h2>
+<ul>
+<li>Atmen Sie ruhig und ohne Anstrengung. Wenn Ihnen schwindelig wird oder Sie sich unwohl fühlen, hören Sie auf und atmen Sie normal weiter.</li>
+<li>Verwenden Sie die App nicht beim Autofahren, im Wasser oder an Orten, an denen ein kurzer Schwindel gefährlich sein könnte.</li>
+</ul>
+
+<h2>Ihre Daten</h2>
+<p>Wie die App mit Daten umgeht, ist in der <a href="privacy.html">Datenschutzerklärung</a> beschrieben.</p>
+
+<h2>Abonnement</h2>
+<p>Wenn die App ein kostenpflichtiges Abonnement anbietet, wird es über Google Play oder den App Store abgeschlossen
+und verwaltet; es gelten die Regeln des jeweiligen Stores, auch für Verlängerung, Kündigung und Erstattungen.</p>
+
+<h2>Keine Gewährleistung</h2>
+<p>Die App wird „wie besehen“ bereitgestellt. Der Entwickler verspricht kein bestimmtes Ergebnis der Übungen und haftet,
+soweit gesetzlich zulässig, nicht für Folgen der Nutzung der App.</p>
+
+<h2>Änderungen und Kontakt</h2>
+<p>Diese Bedingungen können aktualisiert werden; die neue Fassung wird mit neuem Datum auf dieser Seite veröffentlicht. Fragen:
+<a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
+</div>
+<div data-lang="es" hidden>
+<h1>Condiciones de uso</h1>
+<p class="muted">Última actualización: 2 de diciembre de 2026</p>
+<p>Al utilizar la aplicación Pilvy, usted acepta estas condiciones.</p>
+
+<h2>Para qué sirve la aplicación</h2>
+<p>Pilvy ofrece prácticas de respiración que le ayudan a relajarse. No es un producto sanitario y no sustituye el
+consejo, el diagnóstico ni el tratamiento de un profesional. Si padece alguna enfermedad, está embarazada o no tiene
+la certeza de que los ejercicios de respiración sean adecuados para usted, consulte antes a un médico.</p>
+
+<h2>Practique con seguridad</h2>
+<ul>
+<li>Respire con calma y sin forzar. Si siente mareo o malestar, deténgase y respire con normalidad.</li>
+<li>No utilice la aplicación mientras conduce, en el agua ni en ningún lugar donde un mareo momentáneo pueda resultar peligroso.</li>
+</ul>
+
+<h2>Sus datos</h2>
+<p>El tratamiento de los datos por parte de la aplicación se describe en la <a href="privacy.html">Política de privacidad</a>.</p>
+
+<h2>Suscripción</h2>
+<p>Si la aplicación ofrece una suscripción de pago, esta se contrata y se gestiona a través de Google Play o del App
+Store, conforme a las normas de la tienda correspondiente, incluidas la renovación, la cancelación y los reembolsos.</p>
+
+<h2>Sin garantía</h2>
+<p>La aplicación se ofrece «tal cual». El desarrollador no promete ningún resultado concreto de las prácticas y, en la
+medida en que lo permita la ley, no se hace responsable de las consecuencias del uso de la aplicación.</p>
+
+<h2>Cambios y contacto</h2>
+<p>Estas condiciones pueden actualizarse; la nueva versión se publicará en esta página con una nueva fecha. Consultas:
+<a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
+</div>
+<div data-lang="fr" hidden>
+<h1>Conditions d'utilisation</h1>
+<p class="muted">Dernière mise à jour : 2 décembre 2026</p>
+<p>En utilisant l'application Pilvy, vous acceptez les présentes conditions.</p>
+
+<h2>À quoi sert l'application</h2>
+<p>Pilvy propose des exercices de respiration qui aident à se détendre. Ce n'est pas un dispositif médical et
+l'application ne remplace ni un avis, ni un diagnostic, ni un traitement professionnels. Si vous avez un problème de
+santé, si vous êtes enceinte ou si vous n'êtes pas sûr que les exercices de respiration vous conviennent, consultez
+d'abord un médecin.</p>
+
+<h2>Pratiquez en toute sécurité</h2>
+<ul>
+<li>Respirez calmement et sans forcer. En cas de vertige ou de malaise, arrêtez-vous et respirez normalement.</li>
+<li>N'utilisez pas l'application en conduisant, dans l'eau ou dans tout lieu où un instant de vertige pourrait être dangereux.</li>
+</ul>
+
+<h2>Vos données</h2>
+<p>La manière dont l'application traite les données est décrite dans la <a href="privacy.html">Politique de confidentialité</a>.</p>
+
+<h2>Abonnement</h2>
+<p>Si l'application propose un abonnement payant, celui-ci est souscrit et géré via Google Play ou l'App Store,
+selon les règles de la boutique concernée, notamment en matière de renouvellement, de résiliation et de remboursement.</p>
+
+<h2>Absence de garantie</h2>
+<p>L'application est fournie « en l'état ». Le développeur ne promet aucun résultat particulier des exercices et,
+dans les limites autorisées par la loi, n'est pas responsable des conséquences de l'utilisation de l'application.</p>
+
+<h2>Modifications et contact</h2>
+<p>Les présentes conditions peuvent être mises à jour ; la nouvelle version sera publiée sur cette page avec une nouvelle date. Des questions ?
+<a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
+</div>
+<div data-lang="it" hidden>
+<h1>Condizioni d'uso</h1>
+<p class="muted">Ultimo aggiornamento: 2 dicembre 2026</p>
+<p>Utilizzando l'app Pilvy, Lei accetta le presenti condizioni.</p>
+
+<h2>A che cosa serve l'app</h2>
+<p>Pilvy propone pratiche di respirazione che aiutano a rilassarsi. Non è un dispositivo medico e non sostituisce
+il parere, la diagnosi o il trattamento di un professionista. In presenza di una patologia, in gravidanza o in caso
+di dubbi sull'idoneità degli esercizi di respirazione, consulti prima un medico.</p>
+
+<h2>Praticare in sicurezza</h2>
+<ul>
+<li>Respiri con calma e senza sforzo. In caso di capogiri o malessere, si fermi e riprenda a respirare normalmente.</li>
+<li>Non usi l'app alla guida, in acqua o in qualsiasi situazione in cui un momentaneo capogiro potrebbe essere
+pericoloso.</li>
+</ul>
+
+<h2>I Suoi dati</h2>
+<p>Il modo in cui l'app tratta i dati è descritto nell'<a href="privacy.html">Informativa sulla privacy</a>.</p>
+
+<h2>Abbonamento</h2>
+<p>Se l'app offre un abbonamento a pagamento, questo viene acquistato e gestito tramite Google Play o l'App Store,
+secondo le regole del rispettivo store, anche per quanto riguarda rinnovo, disdetta e rimborsi.</p>
+
+<h2>Esclusione di garanzie</h2>
+<p>L'app è fornita «così com'è». Lo sviluppatore non garantisce alcun risultato specifico dalle pratiche e, nei
+limiti consentiti dalla legge, non risponde delle conseguenze derivanti dall'uso dell'app.</p>
+
+<h2>Modifiche e contatti</h2>
+<p>Le presenti condizioni possono essere aggiornate; la nuova versione sarà pubblicata su questa pagina con una nuova
+data. Per domande:
+<a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
 </div>
 <div data-lang="ru" hidden>
-
 <h1>Условия использования</h1>
 <p class="muted">Обновлено: 2 декабря 2026 года</p>
 <p>Используя приложение Pilvy, вы соглашаетесь с этими условиями.</p>
@@ -84,8 +215,7 @@ the extent permitted by law, is not liable for consequences of using the app.</p
 <p>Условия могут обновляться; новая версия появится на этой странице с новой датой. Вопросы:
 <a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
 </div>
-
 </main>
-<script src="lang.js"></script>
+<script src="lang.js?v=3"></script>
 </body>
 </html>
