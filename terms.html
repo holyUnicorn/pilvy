@@ -9,8 +9,18 @@
 </head>
 <body>
 <main>
-<header><a href="index.html"><span class="logo"><svg aria-hidden="true" width="34" height="27" viewBox="0 0 200 160"><path d="M52 136 C24 136 10 114 18 94 C4 78 16 50 42 52 C44 28 72 14 96 28 C112 8 150 14 156 44 C182 42 198 68 186 90 C198 110 182 136 156 136 Z" fill="#FFFFFF" stroke="#2A2238" stroke-width="9" stroke-linejoin="round"></path><path d="M72 90 Q82 98 92 90 M112 90 Q122 98 132 90" fill="none" stroke="#2A2238" stroke-width="9" stroke-linecap="round"></path></svg></span>Pilvy</a></header>
+<header>
+<a href="index.html"><span class="logo"><svg aria-hidden="true" width="34" height="27" viewBox="0 0 200 160"><path d="M52 136 C24 136 10 114 18 94 C4 78 16 50 42 52 C44 28 72 14 96 28 C112 8 150 14 156 44 C182 42 198 68 186 90 C198 110 182 136 156 136 Z" fill="#FFFFFF" stroke="#2A2238" stroke-width="9" stroke-linejoin="round"></path><path d="M72 90 Q82 98 92 90 M112 90 Q122 98 132 90" fill="none" stroke="#2A2238" stroke-width="9" stroke-linecap="round"></path></svg></span>Pilvy</a>
+<div class="lang">
+<button id="lang-button" type="button" aria-haspopup="true" aria-expanded="false">English</button>
+<ul id="lang-menu" hidden>
+<li><button type="button" data-set-lang="en">English</button></li>
+<li><button type="button" data-set-lang="ru">Русский</button></li>
+</ul>
+</div>
+</header>
 
+<div data-lang="en">
 <h1>Terms of Use</h1>
 <p class="muted">Last updated: December 2, 2026</p>
 <p>By using the Pilvy app you agree to these terms.</p>
@@ -41,7 +51,8 @@ the extent permitted by law, is not liable for consequences of using the app.</p
 <p>These terms may be updated; the new version will be published on this page with a new date. Questions:
 <a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
 
-<hr>
+</div>
+<div data-lang="ru" hidden>
 
 <h1>Условия использования</h1>
 <p class="muted">Обновлено: 2 декабря 2026 года</p>
@@ -72,7 +83,9 @@ the extent permitted by law, is not liable for consequences of using the app.</p
 <h2>Изменения и связь</h2>
 <p>Условия могут обновляться; новая версия появится на этой странице с новой датой. Вопросы:
 <a href="mailto:shavkunovunicorn@gmail.com">shavkunovunicorn@gmail.com</a>.</p>
+</div>
 
 </main>
+<script src="lang.js"></script>
 </body>
 </html>
