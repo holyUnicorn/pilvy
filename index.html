@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pilvy</title>
-<link rel="icon" type="image/svg+xml" href="favicon.svg?v=6">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=7">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap">
-<link rel="stylesheet" href="style.css?v=6">
-<script>(function(){var m=new URLSearchParams(location.search).get('theme');try{m=m||localStorage.getItem('pilvy-theme')}catch(e){}if(m!=='light'&&m!=='dark')m='auto';var d=m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.setAttribute('data-theme',d?'dark':'light');r.setAttribute('data-theme-mode',m)})();</script>
+<link rel="stylesheet" href="style.css?v=7">
+<script>(function(){var h=location.hash.match(/theme=(light|dark)/);var m=h?h[1]:new URLSearchParams(location.search).get('theme');try{m=m||localStorage.getItem('pilvy-theme')}catch(e){}if(m!=='light'&&m!=='dark')m='auto';var d=m==='dark'||(m==='auto'&&window.matchMedia('(prefers-color-scheme: dark)').matches);var r=document.documentElement;r.setAttribute('data-theme',d?'dark':'light');r.setAttribute('data-theme-mode',m);if(h)r.setAttribute('data-embedded','')})();</script>
 </head>
 <body data-titled="false">
 <main>
 <header>
-<a class="brand" href="index.html"><img src="favicon.svg?v=6" alt="">Pilvy</a>
+<a class="brand" href="index.html"><img src="favicon.svg?v=7" alt="">Pilvy</a>
 <div class="controls">
 <div class="lang">
 <button class="lang-button theme-button" id="theme-button" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Theme">
@@ -136,6 +136,6 @@ non cura e non previene alcuna patologia.</p>
 </nav>
 </div>
 </main>
-<script src="lang.js?v=6"></script>
+<script src="lang.js?v=7"></script>
 </body>
 </html>
